@@ -1,1 +1,2 @@
-![Loop](https://www.google.com/imgres?imgurl=https%3A%2F%2Fjosipmisko.com%2Fimg%2Freact-function-component-vs-class-component.webp&tbnid=8RQgsgO7Y3WwaM&vet=12ahUKEwjz_87ajtSDAxWNN1kFHU6eAxsQMygDegQIARBf..i&imgrefurl=https%3A%2F%2Fjosipmisko.com%2Fposts%2Freact-functional-vs-class-components&docid=gDjEoNNdXfjLPM&w=1280&h=720&q=class%20component&ved=2ahUKEwjz_87ajtSDAxWNN1kFHU6eAxsQMygDegQIARBf)
+![Loop](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*SvTxMIEudVv8YRW_ELRamw.png)
+
