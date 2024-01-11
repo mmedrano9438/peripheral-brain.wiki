@@ -1,3 +1,3 @@
-PROS: faster and easier to learn vs other languages like c++ and python. 
+PROS: faster and easier to learn vs other languages like c++ and python, client-side security.
 
-CONS: harder for the browser to interpret, harder to debug and see errors, only supports single inheritance, lack multiple inheritance feature, slower rendering, security risks, debugging tools aren't as advanced, browser inconsistencies
+CONS: harder for the browser to interpret, harder to debug and see errors, only supports single inheritance, lack multiple inheritance feature, slower rendering, security risks, debugging tools aren't as advanced, browser inconsistencies, can be secure if used properly, but it can also pose a security risk if not implemented correctly.
