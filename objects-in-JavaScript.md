@@ -1,0 +1,1 @@
+Nearly all objects in JavaScript are instances of Object; a typical object inherits properties (including methods) from Object.prototype.
