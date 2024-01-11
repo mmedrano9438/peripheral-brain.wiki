@@ -1,0 +1,3 @@
+basically its the process of splitting javascript programs into separate modules instead of small scripts, that can be imported when needed. Node.js has this ability. There are a lot of javascript libraries and frameworks that enable module usage, such as: CommonJS, AMD, RequireJS, Webpack, and Babel....
+
+JavaScript modules is dependent on the [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) and [export] statements. There are a lot of browsers that support those statements such as firefox, chrime, edge, safari,  node.js, etc
