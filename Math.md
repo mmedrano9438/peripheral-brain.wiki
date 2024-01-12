@@ -1,0 +1,1 @@
+The `Math` namespace object contains static properties and methods for mathematical constants and functions.
