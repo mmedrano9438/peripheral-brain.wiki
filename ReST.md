@@ -1,0 +1,1 @@
+Representational State Transfer (REST) is a software architecture that imposes conditions on how an API should work.
