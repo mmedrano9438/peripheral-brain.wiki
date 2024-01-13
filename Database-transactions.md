@@ -1,0 +1,1 @@
+A database transaction is a logical unit that generally includes several low-level steps. If one step of the transaction fails, the whole transaction fails. A database transaction is used to create, update, or retrieve data. Think of a database transaction as a series of operations performed within a DBMS.
