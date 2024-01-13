@@ -1,0 +1,1 @@
+SQLite is a C-language library that implements a [small], [fast], [self-contained], [high-reliability], SQL database engine.
