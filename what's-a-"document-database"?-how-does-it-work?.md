@@ -1,0 +1,1 @@
+A document-oriented database allows you to create multiple documents with different fields within the same collection.
