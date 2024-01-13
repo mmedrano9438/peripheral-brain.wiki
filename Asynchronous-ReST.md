@@ -1,0 +1,1 @@
+Asynchronous REST clients can handle multiple requests simultaneously for communication between services
