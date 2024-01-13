@@ -1,0 +1,1 @@
+What is meant by JOINs in SQL? Joining in SQL means retrieving data from two or more than two tables based on a common field
