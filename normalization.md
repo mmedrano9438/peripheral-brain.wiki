@@ -1,0 +1,1 @@
+Schema refinement, also known as normalization, is a technique for organizing data in a database. 
