@@ -1,0 +1,1 @@
+Gulp is a command-line task runner for Node. js. Gulp let us automate processes and run repetitive tasks with ease. What makes Gulp different from other task runners is that it uses Node streams; piping output from one task as an input to the next.
