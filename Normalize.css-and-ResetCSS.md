@@ -1,8 +1,8 @@
-Normalizing maintains useful defaults over non-stylizing everything and it won’t clutter your dev tools window. Moreover, Resetting is meant to strip all default browser styling on elements. For e.g. margins, paddings, and font sizes of all elements are reset to be the same. You will have to redeclare styling for common typographic elements, on the other hand, Normalizing preserves useful default styles rather than stripping all styles of everything.
+Normalizing maintains useful defaults over non-stylizing everything and it won’t clutter your dev tools window. Moreover, Resetting is meant to strip all default browser styling on elements. For e.g. margins, paddings, and font sizes of all elements are reset and you can create whatever you'd like.... You will have to redeclare styling for common typographic elements, on the other hand, Normalizing preserves useful default styles rather than stripping all styles of everything.
 
 Normalize CSS technique:
 
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -23,7 +23,8 @@ Normalize CSS technique:
 
 </body>
 </html>
-`
+
+//////////////////////
 
 Resetting CSS:
 `/*
@@ -33,7 +34,7 @@ Resetting CSS:
   box-sizing: border-box;
 }
 /*
-  2. Remove default margin
+  2. Remove the default margin
 */
 * {
   margin: 0;
