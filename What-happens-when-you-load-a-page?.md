@@ -1,0 +1,1 @@
+refers to the process of retrieving and displaying the contents of a web page on a device connected to the Internet.
