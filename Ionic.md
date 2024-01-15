@@ -1,1 +1,1 @@
-* Ionic is a complete open-source SDK for hybrid mobile app development
+* Ionic is a complete open-source SDK(software development kit) for hybrid mobile app development
