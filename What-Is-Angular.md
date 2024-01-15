@@ -1,0 +1,1 @@
+Angular is a TypeScript-based, free and open-source single-page web application framework 
