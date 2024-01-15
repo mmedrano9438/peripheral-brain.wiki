@@ -1,0 +1,1 @@
+Cassandra is an open-source NoSQL distributed database that manages large amounts of data across commodity servers.
