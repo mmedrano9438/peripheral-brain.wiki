@@ -1,0 +1,1 @@
+Reflow soldering is a process in which a solder paste is used to temporarily attach one or thousands of tiny electrical components to their contact pads
