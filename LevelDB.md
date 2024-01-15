@@ -1,0 +1,1 @@
+The LevelDB database is a fast database that allows you to store key-value pairs.
