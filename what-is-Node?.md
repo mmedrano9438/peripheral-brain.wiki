@@ -1,0 +1,1 @@
+A Node is a data structure that stores a value that can be of any data type and has a pointer to another node.
