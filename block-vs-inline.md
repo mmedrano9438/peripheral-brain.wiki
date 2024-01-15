@@ -4,7 +4,7 @@ In a block formatting context, each box's left outer edge touches the left edge 
 * "In an inline formatting context, boxes are laid out horizontally, one after the other, beginning at the top of a containing block. Horizontal margins, borders, and padding are respected between these boxes. The boxes may be aligned vertically in different ways: their bottoms or tops may be aligned, or the baselines of text within them may be aligned. The rectangular area that contains the boxes that form a line is called a line box." 
 
 Block elements in a horizontal writing mode such as English, lay out vertically, one below the other.
-![Image](https://developer.mozilla.org/en-US/docs/Web/CSS/C…and_inline_layout_in_normal_flow/mdn-vertical.png)
+![img](https://developer.mozilla.org/en-US/docs/Web/CSS/C…and_inline_layout_in_normal_flow/mdn-vertical.png)
 
 In a vertical writing mode then would lay out horizontally.
-![Image](https://developer.mozilla.org/en-US/docs/Web/CSS/C…and_inline_layout_in_normal_flow/mdn-vertical.png)
+![img](https://developer.mozilla.org/en-US/docs/Web/CSS/C…and_inline_layout_in_normal_flow/mdn-vertical.png)
