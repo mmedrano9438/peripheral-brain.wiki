@@ -1,0 +1,1 @@
+copy of the real DOM, so it is a virtual(lightweight) representation of a user interface(UI) in memory. Updating the virtual DOM is comparatively faster than updating the actual DOM
