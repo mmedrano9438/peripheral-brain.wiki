@@ -1,0 +1,3 @@
+<img width="311" alt="Screen Shot 2024-01-15 at 11 25 04 AM" src="https://github.com/mmedrano9438/peripheral-brain/assets/123188373/0f7980e1-6828-425a-ac58-20f62ab80420">
+
+it is important to keep your web browser and any extensions or plugins that you have installed up to date, use caution when clicking on links, and use an antivirus program to scan your device for malware. Using a reputable web browser and enabling security features such as two-factor authentication and secure browsing (HTTPS) is also a good idea.
