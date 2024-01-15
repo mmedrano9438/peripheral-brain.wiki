@@ -1,0 +1,1 @@
+Today, all modern browsers support the async and defer attributes on scripts. These attributes tell the browser it's safe to continue loading the page, while the scripts are being downloaded.
