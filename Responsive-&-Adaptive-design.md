@@ -1,0 +1,5 @@
+* RESPONSIVE: In this design web designers design the user interface of a website in such a manner that whatever device you are using you can access comfortably web page. if we use a web page on the laptop then it splits into a large view but if you use the same web page on mobile then it synchronizes itself.
+![img](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20220203233319/Group-3-3.jpg)
+
+* ADAPTIVE: web designers design the user interface of a website in such a manner that it creates different layouts of the web page for the different devices. so based on the screen size of the device it loads the layout of the page. it creates the different layouts for different devices like screen size as for 320px, 480px, 760px, 960px, 1200px, 1600px. for different sizes of mobile screens, tablet screens, and many more devices it depicts the size of layouts of the screen and displays the content of the page. web designers have to work more because they have to develop six different pages. Pretty much fixed design.
+![Image](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20220203233320/Group-2-4.jpg)
