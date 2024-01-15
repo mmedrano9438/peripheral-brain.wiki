@@ -1,0 +1,1 @@
+other server-side technologies have struggled to provide real-time functionality, but Node. js excels in this area, can handle multiple concurrent connections without sacrificing performance.
