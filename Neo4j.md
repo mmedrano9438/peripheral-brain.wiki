@@ -1,0 +1,1 @@
+Neo4j is a native graph database, which means that it implements a true graph model all the way down to the storage level![Neo4j](https://s7280.pcdn.co/wp-content/uploads/2019/03/Neo4j-01.png)
