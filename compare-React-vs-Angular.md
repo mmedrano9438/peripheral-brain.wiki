@@ -1,0 +1,1 @@
+React is a JavaScript library, whereas Angular is a front-end framework. React uses one-way data binding and virtual DOM, whereas Angular uses two-way data binding and real DOM. React is faster than Angular as it has a smaller bundle size.
