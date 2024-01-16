@@ -1,0 +1,1 @@
+In artificial intelligence and philosophy, case-based reasoning, broadly construed, is the process of solving new problems based on the solutions of similar past problems.
