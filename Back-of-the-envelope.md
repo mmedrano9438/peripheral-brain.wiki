@@ -1,0 +1,1 @@
+'Back-of-the-envelope' estimations involve simplifying complex, detailed problems down to more manageable calculations that can be mentally computed or literally done on the back of an envelope. 
