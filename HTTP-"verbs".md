@@ -1,0 +1,5 @@
+Retrieve a single item (GET)
+Retrieve a list of items (GET)
+Create an item (POST)
+Update an item (PUT)
+Delete an item (DELETE)
