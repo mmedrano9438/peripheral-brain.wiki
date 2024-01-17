@@ -1,0 +1,1 @@
+Higher order functions are functions that take functions as arguments and also return a function as a value.
