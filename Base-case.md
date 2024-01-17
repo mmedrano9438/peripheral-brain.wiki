@@ -1,0 +1,1 @@
+The base case is the condition to stop the recursion
