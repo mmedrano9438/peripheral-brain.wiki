@@ -1,0 +1,2 @@
+* Worker processes are separate instances of a program that run concurrently to perform tasks in parallel. They are often used in server applications to handle incoming client requests more efficiently
+* each worker process typically listens for incoming connections and processes client requests independently of the other worker processes.
