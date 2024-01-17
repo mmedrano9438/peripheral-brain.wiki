@@ -1,0 +1,2 @@
+A client usually does not share any of its resources, but it requests content or service from a server. Clients, therefore, initiate communication sessions with servers, which await incoming requests. Examples of computer applications that use the client–server model are email, network printing, and the World Wide Web.
+<img width="264" alt="Screen Shot 2024-01-17 at 2 22 27 PM" src="https://github.com/mmedrano9438/peripheral-brain/assets/123188373/123c06c1-8eda-4f55-9dcc-aec6606d76d3">
