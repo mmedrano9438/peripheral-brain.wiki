@@ -1,1 +1,1 @@
-Smoke tests should be a test of your whole system together, ensuring that core functionality remains intact.
+Smoke tests should be a test of your whole system together, ensuring that core functionality remains intact. It's a software testing method that is used to determine if a new software build is ready for the next testing phase.
