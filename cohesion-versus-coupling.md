@@ -1,0 +1,1 @@
+In cohesion, the module focuses on a single thing. In coupling, modules are connected to the other modules.
