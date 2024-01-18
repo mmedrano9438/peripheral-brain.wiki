@@ -1,0 +1,1 @@
+Domain Name System, translates human readable domain names
