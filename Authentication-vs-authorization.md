@@ -1,0 +1,1 @@
+Authentication verifies the identity of a user or service, and authorization determines their access rights.
