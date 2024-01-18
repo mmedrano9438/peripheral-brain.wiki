@@ -1,0 +1,1 @@
+Smoke tests should be a test of your whole system together, ensuring that core functionality remains intact.
