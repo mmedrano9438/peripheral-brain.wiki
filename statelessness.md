@@ -1,0 +1,1 @@
+program "does not maintain state" (is stateless), opposite of stateful
