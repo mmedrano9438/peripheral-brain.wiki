@@ -1,0 +1,1 @@
+While unit tests always take results from a single unit, such as a function call, integration tests may aggregate results from various parts and sources. 
