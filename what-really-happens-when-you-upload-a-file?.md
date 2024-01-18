@@ -1,0 +1,1 @@
+to upload a file is to transfer a copy of it to a server. Uploading is most used for transferring files over a network, especially over the internet. Usually, this is done from a client computer to a server.
