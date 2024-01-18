@@ -1,0 +1,1 @@
+**Vertical scaling** also referred to as scale-up, is usually achieved by adding additional resources to current servers in order to help increase the capacity of the current machine. This increases the power and efficiency of your server allowing it to handle more demanding applications.
