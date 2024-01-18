@@ -1,0 +1,2 @@
+a core networking solution used to distribute traffic across multiple servers in a server farm. Load balancers improve application availability and responsiveness and prevent server overload.....also known as a server farm or server pool.
+<img width="494" alt="Screen Shot 2024-01-18 at 11 16 04 AM" src="https://github.com/mmedrano9438/peripheral-brain/assets/123188373/4ab067f2-c300-4847-9ed4-81f40bd7fe8b">
