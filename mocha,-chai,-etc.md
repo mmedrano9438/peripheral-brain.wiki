@@ -1,0 +1,1 @@
+JavaScript test framework running on [Node.js](https://nodejs.org/) and in the browser.
