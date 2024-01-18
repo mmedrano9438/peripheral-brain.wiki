@@ -1,0 +1,2 @@
+Hypertext Transfer Protocol Secure (https) is a combination of the Hypertext Transfer Protocol (HTTP) with the Secure Socket Layer (SSL)/Transport Layer Security (TLS) protocol. TLS is an authentication and security protocol widely implemented in browsers and Web servers.
+<img width="700" alt="Screen Shot 2024-01-18 at 10 54 02 AM" src="https://github.com/mmedrano9438/peripheral-brain/assets/123188373/759ac72c-008d-44a5-be3b-640843ffdc15">
