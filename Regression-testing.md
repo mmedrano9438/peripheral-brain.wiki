@@ -1,0 +1,1 @@
+a type of testing in the software development cycle that runs after every change to ensure that the change introduces no unintended breaks
