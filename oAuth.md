@@ -1,0 +1,1 @@
+a framework that allows users to grant applications access to their information without sharing their passwords.
