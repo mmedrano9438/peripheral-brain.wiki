@@ -1,0 +1,1 @@
+Hostnames and domain names are naming conventions used to identify devices on a network and websites on the internet. The difference between hostname and domain name is that hostnames are for local network use, while domain names are for accessing websites on the internet.
