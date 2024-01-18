@@ -1,0 +1,1 @@
+offers visibility into the stability of a product at every stage of development. This builds customer confidence and improves the overall user experience. Easier code modification. System testing can identify code problems during software development.
