@@ -1,0 +1,1 @@
+collecting or gaining memory back which has been allocated to objects but which is not currently in use in any part of our program.
