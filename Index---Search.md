@@ -1,0 +1,1 @@
+Indexing is the one of important data structure techniques that can be used to access and retrieve data in a more efficient way. An Index is created with the Search key and the Data reference.
