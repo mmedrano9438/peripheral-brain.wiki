@@ -1,0 +1,1 @@
+is a user-defined data type consisting of an ordered set of elements of a single data type.
