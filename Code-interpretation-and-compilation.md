@@ -1,0 +1,1 @@
+A compiled language is converted into machine code so that the processor can execute it. 
