@@ -1,0 +1,1 @@
+it creates an instance of a class. This instance, or object, is a realization of the class and has its own state (data) and behavior (methods).
