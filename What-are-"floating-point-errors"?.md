@@ -1,0 +1,1 @@
+Floating-point errors are a common challenge in computational geometry algorithms, where precision is crucial for accurate geometric calculations.
