@@ -1,0 +1,1 @@
+Big O notation is a mathematical expression that describes the rate of change of an algorithm's efficiency as its arguments scale up. It is used to express both time and space complexity. Space complexity is related to the memory that needs to be allocated for a function.
