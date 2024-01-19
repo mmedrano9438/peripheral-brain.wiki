@@ -1,0 +1,3 @@
+The response to the [CORS](https://developer.mozilla.org/en-US/docs/Glossary/CORS) request is missing the required [Access-Control-Allow-Origin](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin) header, which is used to determine whether or not the resource can be accessed by content operating within the current origin.
+
+If the server is under your control, add the origin of the requesting site to the set of domains permitted access by adding it to the Access-Control-Allow-Origin header's value.
