@@ -1,0 +1,1 @@
+Programming at a very low level (manipulating the bits and bytes). Also may refer to spending excessive time on unimportant refinements.
