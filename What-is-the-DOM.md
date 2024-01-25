@@ -1,2 +1,1 @@
-The Document Object Model (DOM) is the data representation of the objects that comprise the structure and content of a document on the web.
-DOM represents an [HTML] document in memory and uses APIs to create web content and applications.
+The DOM is an object representation of the HTML elements. It acts as a bridge between your code and the user interface, and has a tree-like structure with parent and child relationships.
