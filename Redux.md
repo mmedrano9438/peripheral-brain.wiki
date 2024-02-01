@@ -1,2 +1,1 @@
-Automatically implements complex performance optimizations, so that your own component only re-renders when the data it needs has actually changed.
-(state management tool)
+its a library used to manage or update state, we can call it a (state management tool). It serves as a centralized store and it consists of 3 main components: actions/dispatchers (take an action), centralized store (stores data object for app), and reducers (which are functions that take in current state, perform an action and return new value.
